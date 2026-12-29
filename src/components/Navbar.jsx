@@ -45,9 +45,9 @@ export default function Navbar({ searchQuery, setSearchQuery, activeFilter, setA
           {/* LEFT: Logo */}
           <div className={styles.topLeft}>
             <button className={styles.logo} onClick={() => navigate('/')} id="site-logo">
-              <img src="/logo.jpg" alt="Seam Hards On" className={styles.brandImage} />
+              <img src="/logo.jpg" alt="SteamHards On" className={styles.brandImage} />
               <span className={styles.logoText}>
-                Seam<strong>Hards On</strong>
+                Steam<strong>Hards On</strong>
               </span>
             </button>
           </div>

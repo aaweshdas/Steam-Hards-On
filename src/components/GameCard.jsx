@@ -22,6 +22,10 @@ export default function GameCard({ item, listMode }) {
   const handleCardClick = (e) => {
     // Prevent navigation if clicking the download link
     if (e.target.closest('a')) return;
+    if (item.id && String(item.id).startsWith('cat-')) {
+      window.open(item.driveLink || '#', '_blank', 'noopener,noreferrer');
+      return;
+    }
     navigate(`/game/${item.id}`);
   };
 
